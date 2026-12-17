@@ -1,0 +1,9 @@
+Package: com.yourname.yoffsetisland
+Name: YOffsetIsland
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: Y Offset only for Dynamic Island
+Maintainer: yourname
+Author: yourname
+Section: Tweaks
+Depends: mobilesubstrate
